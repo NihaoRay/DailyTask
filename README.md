@@ -14,11 +14,23 @@
 
 
 
+## APK安装包获取
+
+apk安装包下载获取，在本项目中的release中即可获取到
+
+[DT_20260616_2.3.1.0.apk](https://github.com/NihaoRay/DailyTask/releases/download/DailyTask-wework/DT_20260616_2.3.1.0.apk)
+
+
+
 ## 更新内容
 
 1、 原来的默认是钉钉，现在改为是企业微信
 
-2、编译出apk文件，放到release中，提供给别人快速下载使用
+2、编译出apk文件，放到release中，提供给别人快速下载使用，方便没有android开发环境的朋友方便使用该软件。
+
+
+
+
 
 
 
